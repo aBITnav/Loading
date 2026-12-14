@@ -1,12 +1,188 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cup Loading...</title>
-  <link rel="stylesheet" href="Cup/styles.css">
+  <title>Loading Studio — 104 Unique Pure-CSS Loading Screens &amp; Loaders</title>
+  <meta name="description" content="104 unique pure-CSS loading screens and animations across 10 curated categories with live full-screen preview, accent and speed customization, and 1-click HTML/CSS copy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="loaders.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <div id="cup" role="status" aria-label="Loading"></div>
+<body id="top">
+  <!-- Sticky Glassmorphic Studio Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="brand" aria-label="Loading Studio Home">
+        <span class="brand-mark" aria-hidden="true">◎</span>
+        <span class="brand-title">
+          Loading Studio
+          <span class="brand-pill" id="totalBadge">104 CSS</span>
+        </span>
+      </a>
+
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </span>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search name, tag, or #001... (press /)"
+          autocomplete="off"
+          aria-label="Search loaders by name, tag, or ID"
+        >
+        <button type="button" id="searchClear" class="search-clear" aria-label="Clear search">&times;</button>
+      </div>
+
+      <div class="controls-group">
+        <div class="swatches" id="swatchBar" role="group" aria-label="Accent color">
+          <button type="button" class="swatch active" data-accent="indigo" style="background:#6366f1" title="Indigo" aria-label="Indigo accent"></button>
+          <button type="button" class="swatch" data-accent="cyan" style="background:#06b6d4" title="Cyan" aria-label="Cyan accent"></button>
+          <button type="button" class="swatch" data-accent="emerald" style="background:#10b981" title="Emerald" aria-label="Emerald accent"></button>
+          <button type="button" class="swatch" data-accent="rose" style="background:#f43f5e" title="Rose" aria-label="Rose accent"></button>
+          <button type="button" class="swatch" data-accent="amber" style="background:#f59e0b" title="Amber" aria-label="Amber accent"></button>
+          <button type="button" class="swatch" data-accent="violet" style="background:#8b5cf6" title="Violet" aria-label="Violet accent"></button>
+        </div>
+
+        <label class="speed-control" for="speedSlider">
+          <span>Speed</span>
+          <input type="range" id="speedSlider" min="0.5" max="2" step="0.1" value="1" aria-label="Animation speed">
+          <span class="speed-value" id="speedValue">1.0x</span>
+        </label>
+
+        <button type="button" id="motionToggle" class="icon-btn" aria-pressed="false" title="Pause or resume animations">
+          <span id="motionIcon" aria-hidden="true">⏸</span>
+          <span id="motionLabel">Pause</span>
+        </button>
+
+        <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle dark and light theme">
+          <span id="themeIcon" aria-hidden="true">☀</span>
+          <span id="themeLabel">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Hero Overview -->
+    <section class="hero" aria-label="Overview">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">Pure HTML5 + CSS3 Inventory &bull; Zero Dependencies</div>
+        <h1>104 Handcrafted CSS Loading Screens &amp; Loaders</h1>
+        <p>
+          Explore 104 visually distinct pure-CSS loading animations across 10 curated categories.
+          Tune accent palette and speed live, test any loader as a real glassmorphic full-screen overlay,
+          and copy production-ready HTML &amp; CSS in one click.
+        </p>
+      </div>
+      <div class="hero-actions">
+        <button type="button" id="randomFullscreenBtn" class="btn btn-primary">
+          <span aria-hidden="true">✦</span> Random Full Screen
+        </button>
+        <a href="Cup/cup.html" class="btn" title="View the original Cup/ loading animation demo">
+          <span aria-hidden="true">☕</span> Original Cup Demo
+        </a>
+        <a href="https://github.com/aBITnav/Loading" target="_blank" rel="noopener noreferrer" class="btn">
+          GitHub Repo &nearr;
+        </a>
+      </div>
+    </section>
+
+    <!-- Category Filter Pills -->
+    <nav class="categories-bar" id="categoriesBar" aria-label="Loader categories"></nav>
+
+    <!-- Results Status -->
+    <div class="results-bar">
+      <div id="resultsText">Showing <strong>104</strong> of <strong>104</strong> loaders</div>
+      <button type="button" id="resetFiltersBtn" class="reset-link" hidden>Reset filters</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-grid" id="galleryGrid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Loading Studio</strong> &mdash; Built by Abhinav Jha &bull; Pure CSS3, zero build step, MIT Licensed.
+    </div>
+    <div class="footer-links">
+      <a href="Cup/cup.html">Legacy Cup Demo (Cup/)</a>
+      <a href="https://github.com/aBITnav/Loading" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Real Full-Screen Loading Screen Overlay -->
+  <div class="fullscreen-overlay" id="fullscreenOverlay" role="dialog" aria-modal="true" aria-labelledby="fsName">
+    <div class="fullscreen-top">
+      <div class="fullscreen-meta">
+        <span class="card-id" id="fsId">#001</span>
+        <span class="fullscreen-name" id="fsName">Classic Coffee Cup Fill</span>
+        <span class="card-cat" id="fsCategory">Liquid &amp; Organic</span>
+      </div>
+      <div class="fullscreen-controls">
+        <button type="button" id="fsCopyBtn" class="btn">Copy Code</button>
+        <button type="button" id="fsCloseBtn" class="btn btn-primary">Exit Full Screen (Esc)</button>
+      </div>
+    </div>
+
+    <div class="fullscreen-center">
+      <div class="fullscreen-stage">
+        <div class="fullscreen-scale" id="fsStage"></div>
+      </div>
+      <div class="fullscreen-status">
+        <div class="fullscreen-status-title" id="fsStatusTitle">Loading your workspace...</div>
+        <div class="fullscreen-status-sub" id="fsDesc">Full-screen glassmorphic preview with live theme, accent &amp; speed</div>
+      </div>
+    </div>
+
+    <div class="fullscreen-nav">
+      <button type="button" id="fsPrevBtn" class="btn">&larr; Previous</button>
+      <button type="button" id="fsNextBtn" class="btn">Next &rarr;</button>
+    </div>
+  </div>
+
+  <!-- Copy Code Modal -->
+  <div class="modal-backdrop" id="codeModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="card-id" id="modalId">#001</span>
+          <h2 class="modal-title" id="modalTitle">Classic Coffee Cup Fill</h2>
+        </div>
+        <button type="button" id="modalCloseBtn" class="icon-btn" aria-label="Close code modal">&times; Close</button>
+      </div>
+
+      <div class="modal-preview-strip">
+        <div class="modal-mini-stage" id="modalMiniStage"></div>
+        <div class="modal-tabs" role="tablist" aria-label="Code tabs">
+          <button type="button" class="tab-btn active" data-tab="html" role="tab" aria-selected="true">HTML</button>
+          <button type="button" class="tab-btn" data-tab="css" role="tab" aria-selected="false">CSS</button>
+          <button type="button" class="tab-btn" data-tab="combined" role="tab" aria-selected="false">HTML + CSS</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="code-header">
+          <span class="code-label" id="codeLabel">Standalone HTML markup</span>
+          <button type="button" id="copyActiveCodeBtn" class="btn btn-primary">Copy Snippet</button>
+        </div>
+        <pre class="code-pre"><code id="codeOutput"></code></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="loaders-data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
