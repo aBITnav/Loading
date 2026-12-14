@@ -3,23 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Loading Studio — 104 Unique Pure-CSS Loading Screens &amp; Loaders</title>
-  <meta name="description" content="104 unique pure-CSS loading screens and animations across 10 curated categories with live full-screen preview, accent and speed customization, and 1-click HTML/CSS copy.">
+  <title>Loading Studio — 1,040 Pure-CSS Loading Screens &amp; Agentic Loaders</title>
+  <meta name="description" content="1,040 Pure-CSS Loading Screens &amp; Agentic Loaders Studio — 104 handcrafted archetypes × 10 design skins across 10 real-world use cases with Drag-and-Drop Canvas, Multi-Format Export (HTML/React/Web Component/Agentic JSON), and llms.txt.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="loaders.css">
+  <link rel="stylesheet" href="skins.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
   <!-- Sticky Glassmorphic Studio Bar -->
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="#" class="brand" aria-label="Loading Studio Home">
+      <a href="#top" class="brand" aria-label="Loading Studio Home">
         <span class="brand-mark" aria-hidden="true">◎</span>
         <span class="brand-title">
           Loading Studio
-          <span class="brand-pill" id="totalBadge">104 CSS</span>
+          <span class="brand-pill" id="totalBadge">1,040 CSS</span>
         </span>
       </a>
 
@@ -34,9 +35,9 @@
           type="search"
           id="searchInput"
           class="search-input"
-          placeholder="Search name, tag, or #001... (press /)"
+          placeholder="Search 1,040 styles, AI, cyber, #0042... (/)"
           autocomplete="off"
-          aria-label="Search loaders by name, tag, or ID"
+          aria-label="Search loaders by name, skin, use case, tag, or ID"
         >
         <button type="button" id="searchClear" class="search-clear" aria-label="Clear search">&times;</button>
       </div>
@@ -74,45 +75,276 @@
     <!-- Hero Overview -->
     <section class="hero" aria-label="Overview">
       <div class="hero-copy">
-        <div class="hero-eyebrow">Pure HTML5 + CSS3 Inventory &bull; Zero Dependencies</div>
-        <h1>104 Handcrafted CSS Loading Screens &amp; Loaders</h1>
+        <div class="hero-eyebrow">104 Archetypes &times; 10 Design Skins &times; 10 Use Cases &bull; Zero Build Step</div>
+        <h1>1,040 Pure-CSS Loading Screens &amp; Agentic Loaders Studio</h1>
         <p>
-          Explore 104 visually distinct pure-CSS loading animations across 10 curated categories.
-          Tune accent palette and speed live, test any loader as a real glassmorphic full-screen overlay,
-          and copy production-ready HTML &amp; CSS in one click.
+          Explore 1,040 domain-ready loaders spanning <strong>AI &amp; Agentic</strong>, SaaS, Fintech, DevTools, and more.
+          Drag any loader into the live <strong>Drag &amp; Drop Canvas</strong>, fine-tune skins &amp; motion, and export as
+          HTML+CSS, React JSX, Web Component, or Agentic JSON via <code>llms.txt</code>.
         </p>
       </div>
       <div class="hero-actions">
         <button type="button" id="randomFullscreenBtn" class="btn btn-primary">
           <span aria-hidden="true">✦</span> Random Full Screen
         </button>
+        <button type="button" id="openCanvasHeroBtn" class="btn">
+          <span aria-hidden="true">⊞</span> Drag &amp; Drop Studio
+        </button>
         <a href="Cup/cup.html" class="btn" title="View the original Cup/ loading animation demo">
-          <span aria-hidden="true">☕</span> Original Cup Demo
+          <span aria-hidden="true">☕</span> Original Cup
         </a>
-        <a href="https://github.com/aBITnav/Loading" target="_blank" rel="noopener noreferrer" class="btn">
-          GitHub Repo &nearr;
+        <a href="llms.txt" target="_blank" rel="noopener noreferrer" class="btn" title="Machine-readable AI agent discovery file">
+          llms.txt &nearr;
         </a>
       </div>
     </section>
 
-    <!-- Category Filter Pills -->
-    <nav class="categories-bar" id="categoriesBar" aria-label="Loader categories"></nav>
+    <!-- Studio View Mode Switcher -->
+    <nav class="studio-nav" role="tablist" aria-label="Studio workspace views">
+      <button type="button" class="studio-tab active" data-view="gallery" role="tab" aria-selected="true" id="tabViewGallery">
+        <span aria-hidden="true">▦</span>
+        <span>Browse 1,040 Gallery</span>
+      </button>
+      <button type="button" class="studio-tab" data-view="canvas" role="tab" aria-selected="false" id="tabViewCanvas">
+        <span aria-hidden="true">⊞</span>
+        <span>Drag &amp; Drop Canvas</span>
+        <span class="studio-tab-badge" id="canvasCountBadge">2</span>
+      </button>
+      <button type="button" class="studio-tab" data-view="agentic" role="tab" aria-selected="false" id="tabViewAgentic">
+        <span aria-hidden="true">🤖</span>
+        <span>Agentic API &amp; llms.txt</span>
+      </button>
+    </nav>
 
-    <!-- Results Status -->
-    <div class="results-bar">
-      <div id="resultsText">Showing <strong>104</strong> of <strong>104</strong> loaders</div>
-      <button type="button" id="resetFiltersBtn" class="reset-link" hidden>Reset filters</button>
-    </div>
+    <!-- ==================== VIEW 1: 1,040 GALLERY ==================== -->
+    <section id="viewGallery" class="studio-view active" aria-label="Loader Gallery">
+      <!-- Multi-Facet Filter Deck -->
+      <div class="filter-deck">
+        <div class="filter-row">
+          <span class="filter-row-label">Use Case</span>
+          <div class="filter-pills" id="useCasesBar" role="group" aria-label="Filter by use case"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-row-label">Design Skin</span>
+          <div class="filter-pills" id="skinsBar" role="group" aria-label="Filter by design skin"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-row-label">Archetype</span>
+          <div class="filter-pills" id="categoriesBar" role="group" aria-label="Filter by archetype category"></div>
+        </div>
+      </div>
 
-    <!-- Gallery Grid -->
-    <section class="gallery-grid" id="galleryGrid" aria-live="polite"></section>
+      <!-- Results Status & Active Filters -->
+      <div class="results-bar">
+        <div class="results-left">
+          <div id="resultsText">Showing <strong>1–48</strong> of <strong>1,040</strong> loaders</div>
+          <span class="perf-pill" title="Offscreen cards automatically pause CSS animations via IntersectionObserver">⚡ 60fps Offscreen Auto-Pause</span>
+        </div>
+        <div class="results-right">
+          <span class="drag-hint">Tip: Drag any card onto the bottom Drop Dock or click <strong>+ Canvas</strong></span>
+          <button type="button" id="resetFiltersBtn" class="reset-link" hidden>Reset all filters</button>
+        </div>
+      </div>
+
+      <!-- Paginated Gallery Grid (48 per page) -->
+      <section class="gallery-grid" id="galleryGrid" aria-live="polite"></section>
+
+      <!-- Pagination & Load More Controls -->
+      <div class="pagination-bar" id="paginationBar" aria-label="Gallery pagination">
+        <div class="pagination-left">
+          <button type="button" id="loadMoreBtn" class="btn btn-primary">Load +48 More</button>
+          <span class="pagination-meta" id="paginationMeta">Page 1 of 22</span>
+        </div>
+        <div class="pagination-controls" id="paginationControls"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: DRAG & DROP CANVAS STUDIO ==================== -->
+    <section id="viewCanvas" class="studio-view" hidden aria-label="Drag and Drop Studio Canvas">
+      <div class="canvas-toolbar">
+        <div class="frame-switcher" id="frameSwitcher" role="tablist" aria-label="Target App Frames">
+          <button type="button" class="frame-btn active" data-frame="ai-chat" role="tab" aria-selected="true">🤖 AI Agent Thinking Stream</button>
+          <button type="button" class="frame-btn" data-frame="cloud-dash" role="tab" aria-selected="false">☁️ Cloud Dashboard Card</button>
+          <button type="button" class="frame-btn" data-frame="checkout" role="tab" aria-selected="false">💳 Checkout Modal</button>
+          <button type="button" class="frame-btn" data-frame="splash" role="tab" aria-selected="false">✨ Full-Screen Splash</button>
+        </div>
+        <div class="canvas-toolbar-actions">
+          <button type="button" id="canvasClearBtn" class="btn">Clear Canvas</button>
+          <button type="button" id="canvasExportBtn" class="btn btn-primary">&lt;/&gt; Export Composed Canvas</button>
+        </div>
+      </div>
+
+      <div class="canvas-workspace">
+        <!-- Left Quick Palette (Drag from here or click to add) -->
+        <aside class="canvas-palette" aria-label="Quick loader palette">
+          <div class="panel-header">
+            <h3>Quick Loader Palette</h3>
+            <span class="panel-sub">Drag into frame or click +</span>
+          </div>
+          <input
+            type="search"
+            id="paletteSearchInput"
+            class="palette-search"
+            placeholder="Filter 1,040 loaders (e.g. AI, cyber)..."
+            aria-label="Filter quick palette loaders"
+          >
+          <div class="palette-list" id="paletteList"></div>
+        </aside>
+
+        <!-- Center Live Target App Frame -->
+        <div class="canvas-stage-shell">
+          <div class="app-frame" id="canvasAppFrame" data-frame="ai-chat">
+            <!-- Dynamically rendered frame chrome + live drop zone -->
+          </div>
+        </div>
+
+        <!-- Right Property Inspector -->
+        <aside class="canvas-inspector" aria-label="Loader property inspector">
+          <div class="panel-header">
+            <h3>Live Property Inspector</h3>
+            <span class="panel-sub" id="inspectorItemBadge">Select an item</span>
+          </div>
+          <div id="inspectorEmpty" class="inspector-empty">
+            Click any dropped loader inside the App Frame to customize its caption, size scale, speed, design skin, and accent color.
+          </div>
+          <form id="inspectorForm" class="inspector-form" hidden>
+            <div class="insp-field">
+              <label for="inspCaption">Status Caption</label>
+              <input type="text" id="inspCaption" class="insp-input" maxlength="64" placeholder="Streaming tokens...">
+            </div>
+
+            <div class="insp-field">
+              <label for="inspSkin">Design System Skin Override</label>
+              <select id="inspSkin" class="insp-select"></select>
+            </div>
+
+            <div class="insp-field">
+              <div class="insp-label-row">
+                <label for="inspScale">Size Scale</label>
+                <span class="insp-val" id="inspScaleVal">1.0x</span>
+              </div>
+              <input type="range" id="inspScale" min="0.6" max="1.8" step="0.1" value="1">
+            </div>
+
+            <div class="insp-field">
+              <div class="insp-label-row">
+                <label for="inspSpeed">Local Speed</label>
+                <span class="insp-val" id="inspSpeedVal">1.0x</span>
+              </div>
+              <input type="range" id="inspSpeed" min="0.5" max="2.5" step="0.1" value="1">
+            </div>
+
+            <div class="insp-field">
+              <label for="inspAccentHex">Custom Accent Color</label>
+              <div class="insp-color-row">
+                <input type="color" id="inspAccentPicker" value="#6366f1" aria-label="Pick accent color">
+                <input type="text" id="inspAccentHex" class="insp-input" value="#6366f1" maxlength="16" aria-label="Accent hex code">
+                <button type="button" id="inspAccentReset" class="btn-mini">Reset</button>
+              </div>
+            </div>
+
+            <div class="insp-actions">
+              <button type="button" id="inspMoveUpBtn" class="btn-mini">&uarr; Up</button>
+              <button type="button" id="inspMoveDownBtn" class="btn-mini">&darr; Down</button>
+              <button type="button" id="inspDuplicateBtn" class="btn-mini">Duplicate</button>
+              <button type="button" id="inspRemoveBtn" class="btn-mini btn-danger">Remove</button>
+            </div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: AGENTIC API & LLMS.TXT ==================== -->
+    <section id="viewAgentic" class="studio-view" hidden aria-label="Agentic API and llms.txt">
+      <div class="agentic-grid">
+        <div class="agentic-card agentic-hero-card">
+          <div class="hero-eyebrow">Machine-Readable Component Registry</div>
+          <h2>Plug-and-Play for AI Coding Agents</h2>
+          <p>
+            Point Antigravity, Claude Code, Cursor, or any MCP-enabled agent directly at
+            <code>llms.txt</code> or <code>catalog.json</code> to discover, filter, and embed any of the
+            <strong>1,040 pure-CSS loaders</strong> with zero build dependencies.
+          </p>
+          <div class="agentic-endpoints">
+            <div class="endpoint-row">
+              <span class="endpoint-tag">Discovery</span>
+              <code id="llmsUrlDisplay">https://abitnav.github.io/Loading/llms.txt</code>
+              <button type="button" class="btn-mini" data-copy-url="https://abitnav.github.io/Loading/llms.txt">Copy URL</button>
+              <a href="llms.txt" target="_blank" rel="noopener noreferrer" class="btn-mini">Open &nearr;</a>
+            </div>
+            <div class="endpoint-row">
+              <span class="endpoint-tag">Catalog</span>
+              <code id="catalogUrlDisplay">https://abitnav.github.io/Loading/catalog.json</code>
+              <button type="button" class="btn-mini" data-copy-url="https://abitnav.github.io/Loading/catalog.json">Copy URL</button>
+              <a href="catalog.json" target="_blank" rel="noopener noreferrer" class="btn-mini">Open &nearr;</a>
+            </div>
+            <div class="endpoint-row">
+              <span class="endpoint-tag">Stylesheets</span>
+              <code>https://abitnav.github.io/Loading/loaders.css + skins.css</code>
+              <button type="button" class="btn-mini" data-copy-url='<link rel="stylesheet" href="https://abitnav.github.io/Loading/loaders.css"><link rel="stylesheet" href="https://abitnav.github.io/Loading/skins.css">'>Copy &lt;link&gt;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="agentic-card">
+          <div class="panel-header">
+            <h3>Instant Agent Prompt Generator</h3>
+            <span class="panel-sub">Look up any ID (#0001 – #1040)</span>
+          </div>
+          <div class="agentic-lookup-bar">
+            <input type="text" id="agenticLookupInput" class="insp-input" value="ld-0001" placeholder="Enter ID (ld-0042) or keyword (cyber, rag)..." aria-label="Lookup component ID for agent prompt">
+            <button type="button" id="agenticRandomBtn" class="btn-mini">Random AI Loader</button>
+            <button type="button" id="agenticCopyPromptBtn" class="btn btn-primary">Copy Agent Prompt</button>
+          </div>
+          <div class="agentic-preview-row">
+            <div class="agentic-live-stage" id="agenticLiveStage"></div>
+            <pre class="code-pre agentic-code" id="agenticPromptOutput"></pre>
+          </div>
+        </div>
+
+        <div class="agentic-card">
+          <div class="panel-header">
+            <h3>Fetch &amp; Filter via JavaScript / cURL</h3>
+            <button type="button" id="copyFetchRecipeBtn" class="btn-mini">Copy Snippet</button>
+          </div>
+          <pre class="code-pre agentic-code" id="agenticFetchSnippet">const res = await fetch('https://abitnav.github.io/Loading/catalog.json');
+const catalog = await res.json();
+
+// Find all Cyber Neon loaders designed for AI &amp; Agentic apps
+const aiCyber = catalog.items.filter(
+  (item) =&gt; item.useCase === 'AI &amp; Agentic' &amp;&amp; item.skin === 'cyber'
+);
+console.log(aiCyber[0]); // { id, name, archetype, skin, useCase, caption, tags }</pre>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- Floating Bottom Drop Zone Dock (visible in Gallery View) -->
+  <div class="drop-dock" id="dropDock" aria-label="Drag and Drop Canvas Dock">
+    <div class="drop-dock-inner">
+      <div class="drop-dock-left">
+        <span class="drop-dock-icon" aria-hidden="true">⊞</span>
+        <div class="drop-dock-copy">
+          <strong id="dropDockTitle">Canvas Drop Zone</strong>
+          <span id="dropDockSubtitle">Drag any loader card here or click + Canvas</span>
+        </div>
+      </div>
+      <div class="drop-dock-chips" id="dropDockChips"></div>
+      <div class="drop-dock-actions">
+        <button type="button" id="dockOpenCanvasBtn" class="btn btn-primary">Open Canvas (<span id="dockCountNum">2</span>)</button>
+        <button type="button" id="dockExportBtn" class="btn">Export</button>
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div>
-      <strong>Loading Studio</strong> &mdash; Built by Abhinav Jha &bull; Pure CSS3, zero build step, MIT Licensed.
+      <strong>Loading Studio</strong> &mdash; 1,040 Pure-CSS Loaders by Abhinav Jha &bull; Zero build step, MIT Licensed.
     </div>
     <div class="footer-links">
+      <a href="llms.txt">llms.txt</a>
+      <a href="catalog.json">catalog.json</a>
       <a href="Cup/cup.html">Legacy Cup Demo (Cup/)</a>
       <a href="https://github.com/aBITnav/Loading" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
       <a href="#top">Back to top &uarr;</a>
@@ -123,23 +355,26 @@
   <div class="fullscreen-overlay" id="fullscreenOverlay" role="dialog" aria-modal="true" aria-labelledby="fsName">
     <div class="fullscreen-top">
       <div class="fullscreen-meta">
-        <span class="card-id" id="fsId">#001</span>
-        <span class="fullscreen-name" id="fsName">Classic Coffee Cup Fill</span>
-        <span class="card-cat" id="fsCategory">Liquid &amp; Organic</span>
+        <span class="card-id" id="fsId">#0001</span>
+        <span class="fullscreen-name" id="fsName">Material Tonal Classic Coffee Cup Fill</span>
+        <span class="card-badge" id="fsSkin">Material 3 Tonal</span>
+        <span class="card-badge badge-usecase" id="fsUseCase">AI &amp; Agentic</span>
       </div>
       <div class="fullscreen-controls">
-        <button type="button" id="fsCopyBtn" class="btn">Copy Code</button>
+        <button type="button" id="fsAddCanvasBtn" class="btn">+ Add to Canvas</button>
+        <button type="button" id="fsCopyBtn" class="btn">&lt;/&gt; Export Code</button>
         <button type="button" id="fsCloseBtn" class="btn btn-primary">Exit Full Screen (Esc)</button>
       </div>
     </div>
 
     <div class="fullscreen-center">
-      <div class="fullscreen-stage">
-        <div class="fullscreen-scale" id="fsStage"></div>
+      <div class="fullscreen-stage loader-skin-stage skin-material3" id="fsStageWrap">
+        <div class="fullscreen-scale skin-loader-wrap" id="fsStage"></div>
+        <div class="skin-caption" id="fsCaption">Streaming tokens...</div>
       </div>
       <div class="fullscreen-status">
-        <div class="fullscreen-status-title" id="fsStatusTitle">Loading your workspace...</div>
-        <div class="fullscreen-status-sub" id="fsDesc">Full-screen glassmorphic preview with live theme, accent &amp; speed</div>
+        <div class="fullscreen-status-title" id="fsStatusTitle">Streaming tokens...</div>
+        <div class="fullscreen-status-sub" id="fsDesc">Full-screen glassmorphic preview with live theme, skin, accent &amp; speed</div>
       </div>
     </div>
 
@@ -149,29 +384,41 @@
     </div>
   </div>
 
-  <!-- Copy Code Modal -->
+  <!-- Multi-Format & Agentic Plug-and-Play Export Modal -->
   <div class="modal-backdrop" id="codeModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal">
       <div class="modal-header">
         <div class="modal-title-group">
-          <span class="card-id" id="modalId">#001</span>
-          <h2 class="modal-title" id="modalTitle">Classic Coffee Cup Fill</h2>
+          <span class="card-id" id="modalId">#0001</span>
+          <div>
+            <h2 class="modal-title" id="modalTitle">Material Tonal Classic Coffee Cup Fill</h2>
+            <div class="modal-subtitle" id="modalSubtitle">Material 3 Tonal &bull; AI &amp; Agentic</div>
+          </div>
         </div>
-        <button type="button" id="modalCloseBtn" class="icon-btn" aria-label="Close code modal">&times; Close</button>
+        <button type="button" id="modalCloseBtn" class="icon-btn" aria-label="Close export modal">&times; Close</button>
       </div>
 
       <div class="modal-preview-strip">
-        <div class="modal-mini-stage" id="modalMiniStage"></div>
-        <div class="modal-tabs" role="tablist" aria-label="Code tabs">
-          <button type="button" class="tab-btn active" data-tab="html" role="tab" aria-selected="true">HTML</button>
-          <button type="button" class="tab-btn" data-tab="css" role="tab" aria-selected="false">CSS</button>
-          <button type="button" class="tab-btn" data-tab="combined" role="tab" aria-selected="false">HTML + CSS</button>
+        <div class="modal-mini-stage loader-skin-stage" id="modalMiniStage"></div>
+        <div class="modal-tabs" role="tablist" aria-label="Export format tabs">
+          <button type="button" class="tab-btn active" data-tab="htmlcss" role="tab" aria-selected="true">HTML + CSS</button>
+          <button type="button" class="tab-btn" data-tab="react" role="tab" aria-selected="false">React / JSX</button>
+          <button type="button" class="tab-btn" data-tab="webcomponent" role="tab" aria-selected="false">Web Component</button>
+          <button type="button" class="tab-btn" data-tab="agentic" role="tab" aria-selected="false">🤖 Agentic JSON / Prompt</button>
         </div>
       </div>
 
       <div class="modal-body">
+        <div id="agenticPromptBanner" class="agentic-banner" hidden>
+          <div class="agentic-banner-top">
+            <span class="code-label">1-Click AI Agent Prompt (Antigravity / Claude Code / Cursor)</span>
+            <button type="button" id="copyAgentPromptModalBtn" class="btn btn-primary">Copy AI Prompt</button>
+          </div>
+          <pre class="code-pre agentic-prompt-pre"><code id="agentPromptOutput"></code></pre>
+        </div>
+
         <div class="code-header">
-          <span class="code-label" id="codeLabel">Standalone HTML markup</span>
+          <span class="code-label" id="codeLabel">Zero-dependency standalone HTML + CSS snippet</span>
           <button type="button" id="copyActiveCodeBtn" class="btn btn-primary">Copy Snippet</button>
         </div>
         <pre class="code-pre"><code id="codeOutput"></code></pre>
@@ -183,6 +430,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="loaders-data.js"></script>
+  <script src="catalog-engine.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

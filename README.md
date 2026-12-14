@@ -1,45 +1,66 @@
-# Loading Studio — 104 Pure-CSS Loading Screens & Loaders
+# Loading Studio — 1,040 Pure-CSS Loading Screens & Agentic Loaders
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-6366f1?style=for-the-badge)](https://abitnav.github.io/Loading/)
-[![Loaders](https://img.shields.io/badge/Unique%20CSS%20Loaders-104-10b981?style=for-the-badge)](#categories)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(Pure%20HTML%2FCSS%2FJS)-06b6d4?style=for-the-badge)](#project-structure)
+[![Loaders](https://img.shields.io/badge/Unique%20CSS%20Loaders-1%2C040-10b981?style=for-the-badge)](#architecture)
+[![Agentic Ready](https://img.shields.io/badge/Agentic%20Ready-llms.txt%20%2B%20catalog.json-06b6d4?style=for-the-badge)](#agentic-plug-and-play)
+[![Zero Dependencies](https://img.shields.io/badge/Build%20Step-Zero%20(Pure%20HTML%2FCSS%2FJS)-a855f7?style=for-the-badge)](#project-structure)
 
-An interactive **104-item Pure-CSS Loading Screens & Loaders UI Inventory** built with zero build step, Material Design 3 + Glassmorphism studio controls, live full-screen loading previews, real-time accent & speed customization, and 1-click standalone HTML/CSS copy.
+An interactive **1,040-item Pure-CSS Loading Screens & Agentic Loaders Studio** built with zero build step: **104 handcrafted pure-CSS archetypes × 10 Design System Aesthetic Skins** mapped across **10 real-world use cases** (featuring a dedicated **AI & Agentic** domain), complete with an interactive **Drag & Drop Studio Canvas**, **Multi-Format Export** (HTML+CSS, React/JSX, Shadow DOM Web Component, Agentic JSON/Prompt), and machine-readable **`llms.txt` + `catalog.json`** discovery.
 
-> **Live Gallery:** [https://abitnav.github.io/Loading/](https://abitnav.github.io/Loading/)  
-> **Legacy Heritage Demo:** [Original `Cup/` Loading Animation](https://abitnav.github.io/Loading/Cup/cup.html) (preserved and re-imagined as `#001 Classic Coffee Cup Fill`)
+> **Live Studio:** [https://abitnav.github.io/Loading/](https://abitnav.github.io/Loading/)  
+> **AI Agent Discovery:** [llms.txt](https://abitnav.github.io/Loading/llms.txt) &bull; [catalog.json](https://abitnav.github.io/Loading/catalog.json)  
+> **Legacy Heritage Demo:** [Original `Cup/` Loading Animation](https://abitnav.github.io/Loading/Cup/cup.html) (preserved and featured as `#0001`)
 
 ---
 
 ## Highlights
 
-- **104 Genuinely Unique Pure-CSS Loaders** (`.ld-001` – `.ld-104`), each with its own dedicated CSS geometry, markup, and `@keyframes` choreography.
-- **10 Curated Categories** with live counts and instant filtering.
-- **Sticky Glassmorphic Studio Bar**:
-  - **Dark Mode (default) & Light Mode toggle** persisted in `localStorage`.
-  - **Instant Search** by name, tag, category, or `#ID` (press `/` to focus).
-  - **6 Accent Palettes**: Indigo, Cyan, Emerald, Rose, Amber, and Violet.
-  - **Live Speed Slider** (`0.5x` – `2.0x`) powered by CSS custom property `--speed`.
-  - **Pause / Resume Toggle** + automatic `@media (prefers-reduced-motion: reduce)` support.
-- **Real Full-Screen Preview**: Launch any loader inside a frosted-glass full-viewport loading screen (`ArrowLeft` / `ArrowRight` to browse, `Esc` to exit).
-- **1-Click Copy Code Modal**: Copy standalone **HTML**, **CSS** (pre-populated with your active accent & speed variables), or a **Combined HTML + `<style>`** drop-in snippet.
+- **1,040 Uniquely Named, Domain-Ready Loaders** (`ld-0001` – `ld-1040`):
+  - **104 Handcrafted Pure-CSS Archetypes** (`.ld-001` – `.ld-104`) across 10 curated motion categories.
+  - **10 Distinct Design System Skins** (`skins.css`): Material 3 Tonal, Frosted Glass, Soft Neumorph, Neo-Brutalist, Cyber Neon, Swiss Minimal, 3D Claymorph, Retro Terminal, Aurora Mesh, and Editorial Serif.
+  - **10 Real-World Use Cases**: **AI & Agentic** (*"Streaming tokens..."*, *"Orchestrating 4 subagents..."*, *"Calling MCP tool..."*, *"Verifying RAG citations..."*, *"Synthesizing diff..."*), SaaS & Cloud, Fintech & Banking, Developer & IDE, E-Commerce, Media & Audio, Analytics & Data, Gaming & 3D, Mobile & OS, and Editorial & Brand.
+- **60fps Performance Architecture**:
+  - Smooth **48-card pagination** + **Load +48 More** + live result counters (*"Showing 1–48 of 1,040 loaders"*).
+  - Automatic `IntersectionObserver` offscreen animation pausing (`data-offscreen="true"`), CSS `content-visibility: auto`, and `@media (prefers-reduced-motion: reduce)` compliance.
+- **Interactive Drag & Drop Studio Canvas**:
+  - Drag any gallery card onto the floating **Canvas Drop Dock** or click **+ Canvas**.
+  - Preview and reorder loaders inside **4 live target App Frames**: *AI Agent Thinking Stream*, *Cloud Dashboard Card*, *Checkout Modal*, and *Full-Screen Splash*.
+  - Live **Property Inspector** for custom captions, size scale (`0.6x–1.8x`), local speed (`0.5x–2.5x`), skin override, and custom accent hex color.
+- **Multi-Format & Agentic Export Modal** (on every card AND composed Canvas):
+  1. **HTML + CSS** — Zero-dependency drop-in snippet.
+  2. **React / JSX** — Clean functional component with props (`label`, `speed`, `accent`, `scale`).
+  3. **Web Component** — Self-contained Shadow DOM Custom Element (`<eabhi-loader-0001>` / `<eabhi-loader-stage>`).
+  4. **Agentic JSON + 1-Click AI Prompt** — Structured metadata + copyable prompt for Antigravity, Claude Code, Cursor, or any AI agent.
+- **Dark Mode (default) & Light Mode Toggle**: Seamless parity across gallery, all 10 skins, Drag & Drop Canvas, Full-Screen Overlay, and Export Modal.
 
 ---
 
-## Categories
+## Architecture
 
-| # | Category | Count | Sample Loaders |
-|---|----------|-------|----------------|
-| 1 | **Liquid & Organic** | 11 | Classic Coffee Cup Fill (`#001`), Wave Fill Sphere, Lava Blob, DNA Double Helix, Hourglass Sand, Cell Mitosis |
-| 2 | **Geometric & Origami** | 11 | Folding Cube, Isometric 3D Grid, Hex Hive, Triangle Morph, Prism Rotate, Mandala Bloom |
-| 3 | **Orbital & Cosmic** | 10 | Solar System Orbit, Binary Stars, Atom Electrons, Eclipse Corona, Saturn Orbit, Gyroscope 3D |
-| 4 | **Minimal & Material** | 11 | Material 3 Indeterminate Arc, Apple Activity Spinner, Fluent Chase Ring, Focus Iris, Swiss Cross Spin |
-| 5 | **Kinetic & Physics** | 10 | Newton's Cradle, Pendulum Arc, Bouncing Ball + Shadow, Domino Cascade, Interlocking Gears, Pac-Chomp |
-| 6 | **Audio & Signal** | 10 | Equalizer Bars, Sine Wave Dots, ECG Heartbeat, Radar Sweep, Vinyl Turntable, Oscilloscope |
-| 7 | **Cyber & Matrix** | 10 | Glitch Scan, Terminal Blink, Binary Rain, Circuit Pulse, Laser Scanline, Cyber Shield |
-| 8 | **Progress & Skeleton** | 10 | Card Shimmer Skeleton, Profile Skeleton, Candy Stripe Bar, Segmented Battery, Speedometer Gauge |
-| 9 | **Typography & Brand** | 10 | Bouncing Letters, Typewriter Caret, Flipping Tiles, Split Reveal, Glitch Word, Slide Counter |
-| 10 | **Playful & Creative** | 11 | Paper Plane Loop, Rocket Thrust, Clock Hands, Compass Spin, Ferris Wheel, Infinity Ribbon, Origami Butterfly |
+| Dimension | Count | Details |
+|-----------|-------|---------|
+| **Archetypes** | 104 | `Liquid & Organic` (11), `Geometric & Origami` (11), `Orbital & Cosmic` (10), `Minimal & Material` (11), `Kinetic & Physics` (10), `Audio & Signal` (10), `Cyber & Matrix` (10), `Progress & Skeleton` (10), `Typography & Brand` (10), `Playful & Creative` (11) |
+| **Design Skins** | 10 | `.skin-material3`, `.skin-glass`, `.skin-neumorph`, `.skin-brutalist`, `.skin-cyber`, `.skin-minimal`, `.skin-clay`, `.skin-terminal`, `.skin-aurora`, `.skin-editorial` (104 items each) |
+| **Use Cases** | 10 | `AI & Agentic`, `SaaS & Cloud`, `Fintech & Banking`, `Developer & IDE`, `E-Commerce`, `Media & Audio`, `Analytics & Data`, `Gaming & 3D`, `Mobile & OS`, `Editorial & Brand` (104 items each) |
+| **Total Catalog** | **1,040** | `ld-0001` – `ld-1040` with 100% unique IDs, names, live skin stages, and domain captions |
+
+---
+
+## Agentic Plug-and-Play
+
+AI coding agents can fetch and integrate loaders directly without scraping HTML:
+
+- **Discovery Doc:** `https://abitnav.github.io/Loading/llms.txt`
+- **Catalog Index (~364 KB):** `https://abitnav.github.io/Loading/catalog.json`
+- **Stylesheets:** `https://abitnav.github.io/Loading/loaders.css` & `https://abitnav.github.io/Loading/skins.css`
+
+Example prompt to paste into Antigravity, Claude Code, or Cursor:
+
+```text
+Drop loader #0001 ("Material Tonal Classic Coffee Cup Fill" — AI & Agentic)
+from https://abitnav.github.io/Loading/catalog.json into my app.
+Use https://abitnav.github.io/Loading/llms.txt for stylesheet links and skin markup.
+```
 
 ---
 
@@ -47,16 +68,16 @@ An interactive **104-item Pure-CSS Loading Screens & Loaders UI Inventory** buil
 
 ```text
 .
-├── index.html        # Loading Studio interactive gallery entrypoint
-├── styles.css        # Material 3 + Glassmorphism UI & responsive grid styles
-├── loaders.css       # All 104 unique pure-CSS loader styles & @keyframes (.ld-001 .. .ld-104)
-├── loaders-data.js   # Structured 104-loader inventory metadata & standalone CSS snippets
-├── app.js            # Vanilla ES6 studio controller (search, filters, modals, persistence)
-├── Cup/              # Original legacy Cup loading animation preserved intact
-│   ├── cup.html
-│   ├── styles.css
-│   ├── p.gif
-│   └── q.gif
+├── index.html         # Loading Studio SPA entrypoint (Gallery, Drag & Drop Canvas, Agentic API)
+├── styles.css         # Material 3 + Glassmorphism studio layout, Canvas, Modal, Dark/Light themes
+├── loaders.css        # All 104 handcrafted pure-CSS loader archetypes (.ld-001 .. .ld-104)
+├── skins.css          # 10 Design System Aesthetic Skins (.skin-material3 .. .skin-editorial)
+├── loaders-data.js    # 104 base archetype metadata & exact standalone CSS snippets
+├── catalog-engine.js  # Deterministic 1,040-loader generator (104 archetypes × 10 skins × 10 domains)
+├── app.js             # Vanilla ES6 studio controller (pagination, IntersectionObserver, DnD, exports)
+├── catalog.json       # Compact machine-readable JSON index of all 1,040 loaders
+├── llms.txt           # AI agent discovery & plug-and-play integration spec
+├── Cup/               # Original legacy Cup loading animation preserved intact
 ├── LICENSE
 └── README.md
 ```
@@ -65,7 +86,7 @@ An interactive **104-item Pure-CSS Loading Screens & Loaders UI Inventory** buil
 
 ## Local Preview
 
-Zero install or build step required. Open `index.html` directly or serve locally:
+Zero install or build step required. Serve locally:
 
 ```bash
 python3 -m http.server 8000

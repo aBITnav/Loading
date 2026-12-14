@@ -21,13 +21,19 @@
   --loader-ink: #0f172a;
 }
 
-/* Global pause state & reduced motion support */
+/* Global pause state, offscreen IntersectionObserver pause & reduced motion support */
 .animations-paused .loader-stage *,
 .animations-paused .loader-stage *::before,
 .animations-paused .loader-stage *::after,
 .animations-paused .fullscreen-stage *,
 .animations-paused .fullscreen-stage *::before,
-.animations-paused .fullscreen-stage *::after {
+.animations-paused .fullscreen-stage *::after,
+.animations-paused .canvas-drop-zone *,
+.animations-paused .canvas-drop-zone *::before,
+.animations-paused .canvas-drop-zone *::after,
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after {
   animation-play-state: paused !important;
 }
 

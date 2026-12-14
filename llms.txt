@@ -1,0 +1,99 @@
+# Loading Studio — 1,040 Pure-CSS Loading Screens & Agentic Loaders
+
+> Machine-readable discovery index for AI coding agents (Antigravity, Claude Code, Cursor, Codex, MCP tools).
+> Zero build step. Pure HTML5 + CSS3 + ES6 JS. MIT Licensed.
+
+## Canonical URLs
+
+- Live Interactive Studio: https://abitnav.github.io/Loading/
+- Machine-Readable Catalog (1,040 items, JSON): https://abitnav.github.io/Loading/catalog.json
+- Core 104 Archetype Stylesheet: https://abitnav.github.io/Loading/loaders.css
+- 10 Design System Skins Stylesheet: https://abitnav.github.io/Loading/skins.css
+- Source Repository: https://github.com/aBITnav/Loading
+- Legacy Cup/ Demo: https://abitnav.github.io/Loading/Cup/cup.html
+
+## Architecture Summary
+
+- **Total Loaders:** 1,040 unique styles (`ld-0001` through `ld-1040`)
+- **Base Archetypes:** 104 handcrafted pure-CSS animations (`.ld-001` .. `.ld-104`)
+- **Design System Skins:** 10 CSS modifier classes (104 loaders per skin)
+- **Use-Case Domains:** 10 real-world domains including `AI & Agentic` (104 loaders per domain)
+
+## Design System Skins (`skins.css`)
+
+1. `material3` (`.skin-material3`) — Material 3 Tonal
+2. `glass` (`.skin-glass`) — Frosted Glass
+3. `neumorph` (`.skin-neumorph`) — Soft Neumorph
+4. `brutalist` (`.skin-brutalist`) — Neo-Brutalist
+5. `cyber` (`.skin-cyber`) — Cyber Neon
+6. `minimal` (`.skin-minimal`) — Swiss Minimal
+7. `clay` (`.skin-clay`) — 3D Claymorph
+8. `terminal` (`.skin-terminal`) — Retro Terminal
+9. `aurora` (`.skin-aurora`) — Aurora Mesh
+10. `editorial` (`.skin-editorial`) — Editorial Serif
+
+## Real-World Use-Case Domains
+
+1. `AI & Agentic` (e.g. "Streaming tokens...", "Orchestrating 4 subagents...", "Calling MCP tool...", "Verifying RAG citations...", "Synthesizing diff...")
+2. `SaaS & Cloud`
+3. `Fintech & Banking`
+4. `Developer & IDE`
+5. `E-Commerce`
+6. `Media & Audio`
+7. `Analytics & Data`
+8. `Gaming & 3D`
+9. `Mobile & OS`
+10. `Editorial & Brand`
+
+## Archetype Categories (10)
+
+1. `Liquid & Organic` (11 archetypes × 10 skins = 110)
+2. `Geometric & Origami` (11 archetypes × 10 skins = 110)
+3. `Orbital & Cosmic` (10 archetypes × 10 skins = 100)
+4. `Minimal & Material` (11 archetypes × 10 skins = 110)
+5. `Kinetic & Physics` (10 archetypes × 10 skins = 100)
+6. `Audio & Signal` (10 archetypes × 10 skins = 100)
+7. `Cyber & Matrix` (10 archetypes × 10 skins = 100)
+8. `Progress & Skeleton` (10 archetypes × 10 skins = 100)
+9. `Typography & Brand` (10 archetypes × 10 skins = 100)
+10. `Playful & Creative` (11 archetypes × 10 skins = 110)
+
+## Quick Plug-and-Play Integration (For Agents)
+
+### 1. Discover & Filter via `catalog.json`
+
+```js
+const res = await fetch('https://abitnav.github.io/Loading/catalog.json');
+const catalog = await res.json();
+
+// Pick an AI & Agentic loader with the Cyber Neon skin
+const item = catalog.items.find(
+  (x) => x.useCase === 'AI & Agentic' && x.skin === 'cyber'
+);
+const archetypeHtml = catalog.archetypes[item.archetype].html;
+```
+
+### 2. Embed via CDN / GitHub Pages Stylesheets
+
+```html
+<link rel="stylesheet" href="https://abitnav.github.io/Loading/loaders.css">
+<link rel="stylesheet" href="https://abitnav.github.io/Loading/skins.css">
+
+<div class="loader-skin-stage skin-cyber" style="--accent:#06b6d4; --speed:1.2; --loader-scale:1;">
+  <div class="skin-loader-wrap">
+    <!-- Insert catalog.archetypes[item.archetype].html here -->
+    <div class="ld-005" role="status" aria-label="Loading"><span></span><span></span><span></span></div>
+  </div>
+  <div class="skin-caption">Orchestrating 4 subagents...</div>
+</div>
+```
+
+### 3. Live CSS Custom Properties
+
+- `--accent`: Primary accent hex color (default `#6366f1`)
+- `--accent-2`: Secondary gradient accent hex color (default `#a855f7`)
+- `--accent-soft`: Translucent halo RGBA (default `rgba(99, 102, 241, 0.22)`)
+- `--speed`: Animation speed multiplier (`0.5` to `2.5`, default `1`)
+- `--loader-scale`: Scale multiplier inside `.loader-skin-stage` (default `1`)
+- `[data-theme="light"]`: Switches all 10 skins and loader tracks to Light Mode
+- `[data-offscreen="true"]`: Pauses CSS animations inside offscreen containers for 60fps performance
