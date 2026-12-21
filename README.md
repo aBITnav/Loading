@@ -1,15 +1,15 @@
 # Loading Studio — 1,040 Pure-CSS Loading Screens & Agentic Loaders
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-6366f1?style=for-the-badge)](https://abitnav.github.io/Loading/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-6366f1?style=for-the-badge)](https://eabhisoft.github.io/Loading/)
 [![Loaders](https://img.shields.io/badge/Unique%20CSS%20Loaders-1%2C040-10b981?style=for-the-badge)](#architecture)
 [![Agentic Ready](https://img.shields.io/badge/Agentic%20Ready-llms.txt%20%2B%20catalog.json-06b6d4?style=for-the-badge)](#agentic-plug-and-play)
 [![Zero Dependencies](https://img.shields.io/badge/Build%20Step-Zero%20(Pure%20HTML%2FCSS%2FJS)-a855f7?style=for-the-badge)](#project-structure)
 
 An interactive **1,040-item Pure-CSS Loading Screens & Agentic Loaders Studio** built with zero build step: **104 handcrafted pure-CSS archetypes × 10 Design System Aesthetic Skins** mapped across **10 real-world use cases** (featuring a dedicated **AI & Agentic** domain), complete with an interactive **Drag & Drop Studio Canvas**, **Multi-Format Export** (HTML+CSS, React/JSX, Shadow DOM Web Component, Agentic JSON/Prompt), and machine-readable **`llms.txt` + `catalog.json`** discovery.
 
-> **Live Studio:** [https://abitnav.github.io/Loading/](https://abitnav.github.io/Loading/)  
-> **AI Agent Discovery:** [llms.txt](https://abitnav.github.io/Loading/llms.txt) &bull; [catalog.json](https://abitnav.github.io/Loading/catalog.json)  
-> **Legacy Heritage Demo:** [Original `Cup/` Loading Animation](https://abitnav.github.io/Loading/Cup/cup.html) (preserved and featured as `#0001`)
+> **Live Studio:** [https://eabhisoft.github.io/Loading/](https://eabhisoft.github.io/Loading/)  
+> **AI Agent Discovery:** [llms.txt](https://eabhisoft.github.io/Loading/llms.txt) &bull; [catalog.json](https://eabhisoft.github.io/Loading/catalog.json)  
+> **Legacy Heritage Demo:** [Original `Cup/` Loading Animation](https://eabhisoft.github.io/Loading/Cup/cup.html) (preserved and featured as `#0001`)
 
 ---
 
@@ -50,16 +50,16 @@ An interactive **1,040-item Pure-CSS Loading Screens & Agentic Loaders Studio** 
 
 AI coding agents can fetch and integrate loaders directly without scraping HTML:
 
-- **Discovery Doc:** `https://abitnav.github.io/Loading/llms.txt`
-- **Catalog Index (~364 KB):** `https://abitnav.github.io/Loading/catalog.json`
-- **Stylesheets:** `https://abitnav.github.io/Loading/loaders.css` & `https://abitnav.github.io/Loading/skins.css`
+- **Discovery Doc:** `https://eabhisoft.github.io/Loading/llms.txt`
+- **Catalog Index (~364 KB):** `https://eabhisoft.github.io/Loading/catalog.json`
+- **Stylesheets:** `https://eabhisoft.github.io/Loading/loaders.css` & `https://eabhisoft.github.io/Loading/skins.css`
 
 Example prompt to paste into Antigravity, Claude Code, or Cursor:
 
 ```text
 Drop loader #0001 ("Material Tonal Classic Coffee Cup Fill" — AI & Agentic)
-from https://abitnav.github.io/Loading/catalog.json into my app.
-Use https://abitnav.github.io/Loading/llms.txt for stylesheet links and skin markup.
+from https://eabhisoft.github.io/Loading/catalog.json into my app.
+Use https://eabhisoft.github.io/Loading/llms.txt for stylesheet links and skin markup.
 ```
 
 ---
@@ -98,8 +98,8 @@ Then open [http://localhost:8000/](http://localhost:8000/).
 
 ## License & Copyright
 
-[![License: eAbhiSoft EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-6366f1?style=flat-square)](https://abitnav.github.io/eAbhiSoft/license.html)
+[![License: eAbhiSoft EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-6366f1?style=flat-square)](https://eabhisoft.github.io/eAbhiSoft/license.html)
 
-**Copyright © 2018–2026 [eAbhiSoft](https://abitnav.github.io/eAbhiSoft/) — Founded by [Abhinav Jha (`aBITnav`)](https://github.com/aBITnav)**
+**Copyright © 2018–2026 [eAbhiSoft](https://eabhisoft.github.io/eAbhiSoft/) — Founded by [Abhinav Jha (`aBITnav`)](https://github.com/aBITnav)**
 
-This project is an official artifact under the **eAbhiSoft** umbrella, licensed under the **[eAbhiSoft Public License v1.0 (`EASL-1.0`)](LICENSE)** (`LicenseRef-EASL-1.0`) — see [COPYRIGHT.md](COPYRIGHT.md), [NOTICE](NOTICE), and the [Interactive License Portal](https://abitnav.github.io/eAbhiSoft/license.html).
+This project is an official artifact under the **eAbhiSoft** umbrella, licensed under the **[eAbhiSoft Public License v1.0 (`EASL-1.0`)](LICENSE)** (`LicenseRef-EASL-1.0`) — see [COPYRIGHT.md](COPYRIGHT.md), [NOTICE](NOTICE), and the [Interactive License Portal](https://eabhisoft.github.io/eAbhiSoft/license.html).
