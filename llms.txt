@@ -5,12 +5,12 @@
 
 ## Canonical URLs
 
-- Live Interactive Studio: https://abitnav.github.io/Loading/
-- Machine-Readable Catalog (1,040 items, JSON): https://abitnav.github.io/Loading/catalog.json
-- Core 104 Archetype Stylesheet: https://abitnav.github.io/Loading/loaders.css
-- 10 Design System Skins Stylesheet: https://abitnav.github.io/Loading/skins.css
-- Source Repository: https://github.com/aBITnav/Loading
-- Legacy Cup/ Demo: https://abitnav.github.io/Loading/Cup/cup.html
+- Live Interactive Studio: https://eabhisoft.github.io/Loading/
+- Machine-Readable Catalog (1,040 items, JSON): https://eabhisoft.github.io/Loading/catalog.json
+- Core 104 Archetype Stylesheet: https://eabhisoft.github.io/Loading/loaders.css
+- 10 Design System Skins Stylesheet: https://eabhisoft.github.io/Loading/skins.css
+- Source Repository: https://github.com/eAbhiSoft/Loading
+- Legacy Cup/ Demo: https://eabhisoft.github.io/Loading/Cup/cup.html
 
 ## Architecture Summary
 
@@ -63,7 +63,7 @@
 ### 1. Discover & Filter via `catalog.json`
 
 ```js
-const res = await fetch('https://abitnav.github.io/Loading/catalog.json');
+const res = await fetch('https://eabhisoft.github.io/Loading/catalog.json');
 const catalog = await res.json();
 
 // Pick an AI & Agentic loader with the Cyber Neon skin
@@ -76,8 +76,8 @@ const archetypeHtml = catalog.archetypes[item.archetype].html;
 ### 2. Embed via CDN / GitHub Pages Stylesheets
 
 ```html
-<link rel="stylesheet" href="https://abitnav.github.io/Loading/loaders.css">
-<link rel="stylesheet" href="https://abitnav.github.io/Loading/skins.css">
+<link rel="stylesheet" href="https://eabhisoft.github.io/Loading/loaders.css">
+<link rel="stylesheet" href="https://eabhisoft.github.io/Loading/skins.css">
 
 <div class="loader-skin-stage skin-cyber" style="--accent:#06b6d4; --speed:1.2; --loader-scale:1;">
   <div class="skin-loader-wrap">
